@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.urones.tezgah",
+    "sha256_cert_fingerprints": ["51:95:46:F5:29:12:F0:5D:CD:BF:80:FA:6A:F3:E9:6E:29:5A:DA:F8:D9:79:06:22:0A:4A:AE:68:68:4D:30:A7"]
+  }
+}]
